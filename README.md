@@ -25,11 +25,11 @@ This application provides APIs for:
 ## Setup and Installation
 ### 1- Clone the repository
 ---
-   `git clone`
+   `git clone https://github.com/Imad-Hindi/storefront_backend.git`
 
 ### 2- Navigate to the project directory
 ---
-   `cd storefront_backend_project`
+   `cd storefront_backend`
 
 ### 3- Install dependencies
 ---
