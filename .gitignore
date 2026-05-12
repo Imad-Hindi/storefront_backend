@@ -3,4 +3,3 @@ dist
 *.log
 yarn*
 .env
-/database.json
